@@ -1,0 +1,8 @@
+username,password,role,patient_id
+admin,admin123,admin,
+doc1,doc123,doctor1,
+doc2,doc234,doctor2,
+doc3,doc345,doctor3,
+pat1,pat123,patient,P001
+pat2,pat234,patient,P002
+pat3,pat345,patient,P003
